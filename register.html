@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register - Budget Tracker</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#0f172a;
+  font-family:sans-serif;
+}
+
+.register-box{
+  width:350px;
+  padding:40px;
+  background:#111827;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1{
+  color:white;
+  text-align:center;
+  margin-bottom:30px;
+}
+
+input{
+  width:100%;
+  padding:14px;
+  margin:10px 0;
+  border:none;
+  border-radius:10px;
+  background:#1f2937;
+  color:white;
+}
+
+button{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(135deg,#7c3aed,#00d4ff);
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+p{
+  text-align:center;
+  color:#94a3b8;
+}
+
+a{
+  color:#00d4ff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="register-box">
+
+<h1>📝 Register</h1>
+
+<form action="php/register.php" method="POST">
+
+<input
+type="text"
+name="username"
+placeholder="Enter Username"
+required>
+
+<input
+type="email"
+name="email"
+placeholder="Enter Email"
+required>
+
+<input
+type="password"
+name="password"
+placeholder="Enter Password"
+required>
+
+<button type="submit">
+Create Account
+</button>
+
+</form>
+
+<p>
+Already have account?
+<a href="index.html">
+Login
+</a>
+</p>
+
+</div>
+
+</body>
+</html>
